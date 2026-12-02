@@ -1,9 +1,14 @@
 # questboard
 
-maintains, organizes, and keeps track of chores to help me manage my chore workload
+maintains, organizes, and keeps track of chores to help me manage chore workload. 
 
-board with quests posted on it that each help do a chore
-quest = paper with required actions listed, upon completion of set action promises a reward typically virtual currency
+turn chores into quests. design a quest, complete it, and the result is stored in PostgreSQL. A closed beta ran with 10 people.
+
+
+![QuestBoard](docs/screenshot.png)
+
+**live demo:** not deployed yet.
+
 
 ## quest based system
 
